@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>📘 LearnPath</h1>
+
+<h2>Welcome, {{ request.user.username }} 👋</h2>
+
+<h3>Your Progress</h3>
+
+<progress value="0" max="100"></progress>
+
+<p>0% Completed</p>
+
+<hr>
+
+<h3>Your Courses</h3>
+
+<div class="course">
+
+<p>🐍 Python</p>
+<a class="btn" href="/python/">Open</a>
+
+</div>
+
+<div class="course">
+
+<p>🌐 HTML & CSS</p>
+<a class="btn" href="/html/">Open</a>
+
+</div>
+
+<div class="course">
+
+<p>⚡ JavaScript</p>
+<a class="btn" href="/javascript/">Open</a>
+
+</div>
+
+<div class="course">
+
+<p>🚀 Django</p>
+<a class="btn" href="/django/">Open</a>
+
+</div>
+
+<br>
+
+<a href="/">Logout</a>
+
+</div>
+
+</body>
+</html>
